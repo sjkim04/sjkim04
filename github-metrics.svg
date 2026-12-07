@@ -69,7 +69,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            1684 Commits
+                            1669 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -1368,6 +1368,13 @@
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
                         </g>
+                        <g transform="translate(44.199999999999996, 26)">
+                            <g transform="translate(0, 6)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                        </g>
                     </g>
                 </svg>
             </section>
@@ -1426,7 +1433,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 5a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm.061 3.073a4 4 0 10-5.123 0 6.004 6.004 0 00-3.431 5.142.75.75 0 001.498.07 4.5 4.5 0 018.99 0 .75.75 0 101.498-.07 6.005 6.005 0 00-3.432-5.142z"/>
                             </svg>
-                            sjkim (1244 ELO)
+                            sjkim (1245 ELO)
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -1440,13 +1447,13 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M4.75 0a.75.75 0 01.75.75V2h5V.75a.75.75 0 011.5 0V2h1.25c.966 0 1.75.784 1.75 1.75v10.5A1.75 1.75 0 0113.25 16H2.75A1.75 1.75 0 011 14.25V3.75C1 2.784 1.784 2 2.75 2H4V.75A.75.75 0 014.75 0zm0 3.5h8.5a.25.25 0 01.25.25V6h-11V3.75a.25.25 0 01.25-.25h2zm-2.25 4v6.75c0 .138.112.25.25.25h10.5a.25.25 0 00.25-.25V7.5h-11z"/>
                             </svg>
-                            2026.12.04
+                            2026.12.07
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path d="M4.243 4.757a3.757 3.757 0 115.851 3.119 6.006 6.006 0 013.9 5.339.75.75 0 01-.715.784H2.721a.75.75 0 01-.714-.784 6.006 6.006 0 013.9-5.34 3.753 3.753 0 01-1.664-3.118z"/>
                             </svg>
-                            thom286 (1221 ELO)
+                            nasimkw (1239 ELO)
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -1668,8 +1675,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-1">
-                        <div class="from" style="left: 240px; top: 40px;">♟︎</div>
-                        <div class="to" style="left: 240px; top: 40px;">♟︎</div>
+                        <div class="from" style="left: 160px; top: 40px;">♟︎</div>
+                        <div class="to" style="left: 160px; top: 40px;">♟︎</div>
                         <style>@keyframes chess-move-1-from {
                     100% {
                       opacity: 1;
@@ -1691,9 +1698,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #ECDAB9;
-                      left: 240px;
-                      top: 80px;
+                      background-color: #C5A076;
+                      left: 160px;
+                      top: 120px;
                     }
                   }
                   .chess-move-1 .to {
@@ -1702,8 +1709,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-2">
-                        <div class="from" style="left: 120px; top: 240px;">♙</div>
-                        <div class="to" style="left: 120px; top: 240px;">♙</div>
+                        <div class="from" style="left: 240px; top: 280px;">♘</div>
+                        <div class="to" style="left: 240px; top: 280px;">♘</div>
                         <style>@keyframes chess-move-2-from {
                     100% {
                       opacity: 1;
@@ -1725,9 +1732,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #C5A076;
-                      left: 120px;
-                      top: 160px;
+                      background-color: #ECDAB9;
+                      left: 200px;
+                      top: 200px;
                     }
                   }
                   .chess-move-2 .to {
@@ -1736,8 +1743,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-3">
-                        <div class="from" style="left: 200px; top: 0px;">♝</div>
-                        <div class="to" style="left: 200px; top: 0px;">♝</div>
+                        <div class="from" style="left: 40px; top: 0px;">♞</div>
+                        <div class="to" style="left: 40px; top: 0px;">♞</div>
                         <style>@keyframes chess-move-3-from {
                     100% {
                       opacity: 1;
@@ -1759,9 +1766,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #C5A076;
-                      left: 240px;
-                      top: 40px;
+                      background-color: #ECDAB9;
+                      left: 80px;
+                      top: 80px;
                     }
                   }
                   .chess-move-3 .to {
@@ -1770,13 +1777,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-4">
-                        <div class="from" style="left: 240px; top: 280px;">♘</div>
-                        <div class="to" style="left: 240px; top: 280px;">♘</div>
+                        <div class="from" style="left: 200px; top: 280px;">♗</div>
+                        <div class="to" style="left: 200px; top: 280px;">♗</div>
                         <style>@keyframes chess-move-4-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #C5A076;
+                      background-color: #ECDAB9;
                     }
                   }
                   .chess-move-4 .from {
@@ -1794,8 +1801,8 @@
                     100% {
                       opacity: 1;
                       background-color: #ECDAB9;
-                      left: 200px;
-                      top: 200px;
+                      left: 80px;
+                      top: 160px;
                     }
                   }
                   .chess-move-4 .to {
@@ -1804,13 +1811,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-5">
-                        <div class="from" style="left: 40px; top: 40px;">♟︎</div>
-                        <div class="to" style="left: 40px; top: 40px;">♟︎</div>
+                        <div class="from" style="left: 200px; top: 0px;">♝</div>
+                        <div class="to" style="left: 200px; top: 0px;">♝</div>
                         <style>@keyframes chess-move-5-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #ECDAB9;
+                      background-color: #C5A076;
                     }
                   }
                   .chess-move-5 .from {
@@ -1828,8 +1835,8 @@
                     100% {
                       opacity: 1;
                       background-color: #C5A076;
-                      left: 40px;
-                      top: 80px;
+                      left: 80px;
+                      top: 120px;
                     }
                   }
                   .chess-move-5 .to {
@@ -1838,13 +1845,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-6">
-                        <div class="from" style="left: 80px; top: 240px;">♙</div>
-                        <div class="to" style="left: 80px; top: 240px;">♙</div>
+                        <div class="from" style="left: 160px; top: 280px;">♔</div>
+                        <div class="to" style="left: 160px; top: 280px;">♔</div>
                         <style>@keyframes chess-move-6-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #ECDAB9;
+                      background-color: #C5A076;
                     }
                   }
                   .chess-move-6 .from {
@@ -1862,8 +1869,8 @@
                     100% {
                       opacity: 1;
                       background-color: #C5A076;
-                      left: 80px;
-                      top: 200px;
+                      left: 240px;
+                      top: 280px;
                     }
                   }
                   .chess-move-6 .to {
@@ -1872,8 +1879,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-7">
-                        <div class="from" style="left: 80px; top: 0px;">♝</div>
-                        <div class="to" style="left: 80px; top: 0px;">♝</div>
+                        <div class="from" style="left: 240px; top: 0px;">♞</div>
+                        <div class="to" style="left: 240px; top: 0px;">♞</div>
                         <style>@keyframes chess-move-7-from {
                     100% {
                       opacity: 1;
@@ -1895,9 +1902,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #ECDAB9;
-                      left: 40px;
-                      top: 40px;
+                      background-color: #C5A076;
+                      left: 200px;
+                      top: 80px;
                     }
                   }
                   .chess-move-7 .to {
@@ -1906,13 +1913,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-8">
-                        <div class="from" style="left: 200px; top: 280px;">♗</div>
-                        <div class="to" style="left: 200px; top: 280px;">♗</div>
+                        <div class="from" style="left: 120px; top: 240px;">♙</div>
+                        <div class="to" style="left: 120px; top: 240px;">♙</div>
                         <style>@keyframes chess-move-8-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #ECDAB9;
+                      background-color: #C5A076;
                     }
                   }
                   .chess-move-8 .from {
@@ -1940,13 +1947,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-9">
-                        <div class="from" style="left: 160px; top: 40px;">♟︎</div>
-                        <div class="to" style="left: 160px; top: 40px;">♟︎</div>
+                        <div class="from" style="left: 280px; top: 40px;">♟︎</div>
+                        <div class="to" style="left: 280px; top: 40px;">♟︎</div>
                         <style>@keyframes chess-move-9-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #C5A076;
+                      background-color: #ECDAB9;
                     }
                   }
                   .chess-move-9 .from {
@@ -1963,8 +1970,8 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #ECDAB9;
-                      left: 160px;
+                      background-color: #C5A076;
+                      left: 280px;
                       top: 80px;
                     }
                   }
@@ -1974,13 +1981,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-10">
-                        <div class="from" style="left: 160px; top: 280px;">♔</div>
-                        <div class="to" style="left: 160px; top: 280px;">♔</div>
+                        <div class="from" style="left: 200px; top: 280px;">♖</div>
+                        <div class="to" style="left: 200px; top: 280px;">♖</div>
                         <style>@keyframes chess-move-10-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #C5A076;
+                      background-color: #ECDAB9;
                     }
                   }
                   .chess-move-10 .from {
@@ -1998,7 +2005,7 @@
                     100% {
                       opacity: 1;
                       background-color: #C5A076;
-                      left: 240px;
+                      left: 160px;
                       top: 280px;
                     }
                   }
@@ -2008,13 +2015,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-11">
-                        <div class="from" style="left: 240px; top: 0px;">♞</div>
-                        <div class="to" style="left: 240px; top: 0px;">♞</div>
+                        <div class="from" style="left: 120px; top: 0px;">♛</div>
+                        <div class="to" style="left: 120px; top: 0px;">♛</div>
                         <style>@keyframes chess-move-11-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #ECDAB9;
+                      background-color: #C5A076;
                     }
                   }
                   .chess-move-11 .from {
@@ -2042,13 +2049,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-12">
-                        <div class="from" style="left: 200px; top: 280px;">♖</div>
-                        <div class="to" style="left: 200px; top: 280px;">♖</div>
+                        <div class="from" style="left: 80px; top: 280px;">♗</div>
+                        <div class="to" style="left: 80px; top: 280px;">♗</div>
                         <style>@keyframes chess-move-12-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #ECDAB9;
+                      background-color: #C5A076;
                     }
                   }
                   .chess-move-12 .from {
@@ -2067,7 +2074,7 @@
                       opacity: 1;
                       background-color: #C5A076;
                       left: 160px;
-                      top: 280px;
+                      top: 200px;
                     }
                   }
                   .chess-move-12 .to {
@@ -2076,8 +2083,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-13">
-                        <div class="from" style="left: 160px; top: 0px;">♚</div>
-                        <div class="to" style="left: 160px; top: 0px;">♚</div>
+                        <div class="from" style="left: 40px; top: 40px;">♟︎</div>
+                        <div class="to" style="left: 40px; top: 40px;">♟︎</div>
                         <style>@keyframes chess-move-13-from {
                     100% {
                       opacity: 1;
@@ -2099,9 +2106,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #ECDAB9;
-                      left: 240px;
-                      top: 0px;
+                      background-color: #C5A076;
+                      left: 40px;
+                      top: 80px;
                     }
                   }
                   .chess-move-13 .to {
@@ -2110,13 +2117,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-14">
-                        <div class="from" style="left: 80px; top: 280px;">♗</div>
-                        <div class="to" style="left: 80px; top: 280px;">♗</div>
+                        <div class="from" style="left: 80px; top: 240px;">♙</div>
+                        <div class="to" style="left: 80px; top: 240px;">♙</div>
                         <style>@keyframes chess-move-14-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #C5A076;
+                      background-color: #ECDAB9;
                     }
                   }
                   .chess-move-14 .from {
@@ -2134,8 +2141,8 @@
                     100% {
                       opacity: 1;
                       background-color: #C5A076;
-                      left: 200px;
-                      top: 160px;
+                      left: 80px;
+                      top: 200px;
                     }
                   }
                   .chess-move-14 .to {
@@ -2144,8 +2151,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-15">
-                        <div class="from" style="left: 120px; top: 40px;">♟︎</div>
-                        <div class="to" style="left: 120px; top: 40px;">♟︎</div>
+                        <div class="from" style="left: 80px; top: 80px;">♞</div>
+                        <div class="to" style="left: 80px; top: 80px;">♞</div>
                         <style>@keyframes chess-move-15-from {
                     100% {
                       opacity: 1;
@@ -2167,8 +2174,8 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #ECDAB9;
-                      left: 120px;
+                      background-color: #C5A076;
+                      left: 0px;
                       top: 120px;
                     }
                   }
@@ -2178,8 +2185,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-16">
-                        <div class="from" style="left: 160px; top: 160px;">♙</div>
-                        <div class="to" style="left: 160px; top: 160px;">♙</div>
+                        <div class="from" style="left: 80px; top: 160px;">♗</div>
+                        <div class="to" style="left: 80px; top: 160px;">♗</div>
                         <style>@keyframes chess-move-16-from {
                     100% {
                       opacity: 1;
@@ -2202,8 +2209,8 @@
                     100% {
                       opacity: 1;
                       background-color: #ECDAB9;
-                      left: 120px;
-                      top: 120px;
+                      left: 40px;
+                      top: 200px;
                     }
                   }
                   .chess-move-16 .to {
@@ -2212,8 +2219,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-17">
-                        <div class="from" style="left: 160px; top: 40px;">♞</div>
-                        <div class="to" style="left: 160px; top: 40px;">♞</div>
+                        <div class="from" style="left: 40px; top: 80px;">♟︎</div>
+                        <div class="to" style="left: 40px; top: 80px;">♟︎</div>
                         <style>@keyframes chess-move-17-from {
                     100% {
                       opacity: 1;
@@ -2236,7 +2243,7 @@
                     100% {
                       opacity: 1;
                       background-color: #ECDAB9;
-                      left: 120px;
+                      left: 40px;
                       top: 120px;
                     }
                   }
@@ -2246,13 +2253,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-18">
-                        <div class="from" style="left: 200px; top: 160px;">♗</div>
-                        <div class="to" style="left: 200px; top: 160px;">♗</div>
+                        <div class="from" style="left: 40px; top: 280px;">♘</div>
+                        <div class="to" style="left: 40px; top: 280px;">♘</div>
                         <style>@keyframes chess-move-18-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #C5A076;
+                      background-color: #ECDAB9;
                     }
                   }
                   .chess-move-18 .from {
@@ -2270,8 +2277,8 @@
                     100% {
                       opacity: 1;
                       background-color: #C5A076;
-                      left: 240px;
-                      top: 200px;
+                      left: 120px;
+                      top: 240px;
                     }
                   }
                   .chess-move-18 .to {
@@ -2280,13 +2287,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-19">
-                        <div class="from" style="left: 80px; top: 40px;">♟︎</div>
-                        <div class="to" style="left: 80px; top: 40px;">♟︎</div>
+                        <div class="from" style="left: 40px; top: 120px;">♟︎</div>
+                        <div class="to" style="left: 40px; top: 120px;">♟︎</div>
                         <style>@keyframes chess-move-19-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #C5A076;
+                      background-color: #ECDAB9;
                     }
                   }
                   .chess-move-19 .from {
@@ -2304,8 +2311,8 @@
                     100% {
                       opacity: 1;
                       background-color: #C5A076;
-                      left: 80px;
-                      top: 120px;
+                      left: 40px;
+                      top: 160px;
                     }
                   }
                   .chess-move-19 .to {
@@ -2337,8 +2344,8 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #ECDAB9;
-                      left: 80px;
+                      background-color: #C5A076;
+                      left: 40px;
                       top: 160px;
                     }
                   }
@@ -2348,13 +2355,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-21">
-                        <div class="from" style="left: 120px; top: 120px;">♞</div>
-                        <div class="to" style="left: 120px; top: 120px;">♞</div>
+                        <div class="from" style="left: 80px; top: 120px;">♝</div>
+                        <div class="to" style="left: 80px; top: 120px;">♝</div>
                         <style>@keyframes chess-move-21-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #ECDAB9;
+                      background-color: #C5A076;
                     }
                   }
                   .chess-move-21 .from {
@@ -2382,8 +2389,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-22">
-                        <div class="from" style="left: 120px; top: 200px;">♗</div>
-                        <div class="to" style="left: 120px; top: 200px;">♗</div>
+                        <div class="from" style="left: 0px; top: 240px;">♙</div>
+                        <div class="to" style="left: 0px; top: 240px;">♙</div>
                         <style>@keyframes chess-move-22-from {
                     100% {
                       opacity: 1;
@@ -2405,9 +2412,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #ECDAB9;
-                      left: 160px;
-                      top: 160px;
+                      background-color: #C5A076;
+                      left: 0px;
+                      top: 200px;
                     }
                   }
                   .chess-move-22 .to {
@@ -2416,8 +2423,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-23">
-                        <div class="from" style="left: 80px; top: 120px;">♟︎</div>
-                        <div class="to" style="left: 80px; top: 120px;">♟︎</div>
+                        <div class="from" style="left: 40px; top: 160px;">♝</div>
+                        <div class="to" style="left: 40px; top: 160px;">♝</div>
                         <style>@keyframes chess-move-23-from {
                     100% {
                       opacity: 1;
@@ -2441,7 +2448,7 @@
                       opacity: 1;
                       background-color: #C5A076;
                       left: 120px;
-                      top: 160px;
+                      top: 240px;
                     }
                   }
                   .chess-move-23 .to {
@@ -2450,13 +2457,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-24">
-                        <div class="from" style="left: 160px; top: 160px;">♗</div>
-                        <div class="to" style="left: 160px; top: 160px;">♗</div>
+                        <div class="from" style="left: 160px; top: 200px;">♗</div>
+                        <div class="to" style="left: 160px; top: 200px;">♗</div>
                         <style>@keyframes chess-move-24-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #ECDAB9;
+                      background-color: #C5A076;
                     }
                   }
                   .chess-move-24 .from {
@@ -2473,9 +2480,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #ECDAB9;
-                      left: 40px;
-                      top: 40px;
+                      background-color: #C5A076;
+                      left: 120px;
+                      top: 240px;
                     }
                   }
                   .chess-move-24 .to {
@@ -2484,8 +2491,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-25">
-                        <div class="from" style="left: 120px; top: 160px;">♟︎</div>
-                        <div class="to" style="left: 120px; top: 160px;">♟︎</div>
+                        <div class="from" style="left: 0px; top: 120px;">♞</div>
+                        <div class="to" style="left: 0px; top: 120px;">♞</div>
                         <style>@keyframes chess-move-25-from {
                     100% {
                       opacity: 1;
@@ -2508,7 +2515,7 @@
                     100% {
                       opacity: 1;
                       background-color: #ECDAB9;
-                      left: 120px;
+                      left: 40px;
                       top: 200px;
                     }
                   }
@@ -2541,9 +2548,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #C5A076;
-                      left: 120px;
-                      top: 240px;
+                      background-color: #ECDAB9;
+                      left: 40px;
+                      top: 200px;
                     }
                   }
                   .chess-move-26 .to {
@@ -2552,13 +2559,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-27">
-                        <div class="from" style="left: 40px; top: 160px;">♞</div>
-                        <div class="to" style="left: 40px; top: 160px;">♞</div>
+                        <div class="from" style="left: 80px; top: 0px;">♝</div>
+                        <div class="to" style="left: 80px; top: 0px;">♝</div>
                         <style>@keyframes chess-move-27-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #C5A076;
+                      background-color: #ECDAB9;
                     }
                   }
                   .chess-move-27 .from {
@@ -2576,8 +2583,8 @@
                     100% {
                       opacity: 1;
                       background-color: #ECDAB9;
-                      left: 80px;
-                      top: 240px;
+                      left: 0px;
+                      top: 80px;
                     }
                   }
                   .chess-move-27 .to {
@@ -2586,13 +2593,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-28">
-                        <div class="from" style="left: 40px; top: 40px;">♗</div>
-                        <div class="to" style="left: 40px; top: 40px;">♗</div>
+                        <div class="from" style="left: 120px; top: 240px;">♗</div>
+                        <div class="to" style="left: 120px; top: 240px;">♗</div>
                         <style>@keyframes chess-move-28-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #ECDAB9;
+                      background-color: #C5A076;
                     }
                   }
                   .chess-move-28 .from {
@@ -2609,9 +2616,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #ECDAB9;
-                      left: 0px;
-                      top: 0px;
+                      background-color: #C5A076;
+                      left: 40px;
+                      top: 160px;
                     }
                   }
                   .chess-move-28 .to {
@@ -2620,8 +2627,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-29">
-                        <div class="from" style="left: 80px; top: 240px;">♞</div>
-                        <div class="to" style="left: 80px; top: 240px;">♞</div>
+                        <div class="from" style="left: 120px; top: 40px;">♟︎</div>
+                        <div class="to" style="left: 120px; top: 40px;">♟︎</div>
                         <style>@keyframes chess-move-29-from {
                     100% {
                       opacity: 1;
@@ -2644,8 +2651,8 @@
                     100% {
                       opacity: 1;
                       background-color: #C5A076;
-                      left: 160px;
-                      top: 280px;
+                      left: 120px;
+                      top: 80px;
                     }
                   }
                   .chess-move-29 .to {
@@ -2654,13 +2661,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-30">
-                        <div class="from" style="left: 200px; top: 200px;">♘</div>
-                        <div class="to" style="left: 200px; top: 200px;">♘</div>
+                        <div class="from" style="left: 0px; top: 280px;">♖</div>
+                        <div class="to" style="left: 0px; top: 280px;">♖</div>
                         <style>@keyframes chess-move-30-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #ECDAB9;
+                      background-color: #C5A076;
                     }
                   }
                   .chess-move-30 .from {
@@ -2677,8 +2684,8 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #C5A076;
-                      left: 160px;
+                      background-color: #ECDAB9;
+                      left: 120px;
                       top: 280px;
                     }
                   }
@@ -2688,13 +2695,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-31">
-                        <div class="from" style="left: 40px; top: 0px;">♞</div>
-                        <div class="to" style="left: 40px; top: 0px;">♞</div>
+                        <div class="from" style="left: 0px; top: 0px;">♜</div>
+                        <div class="to" style="left: 0px; top: 0px;">♜</div>
                         <style>@keyframes chess-move-31-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #C5A076;
+                      background-color: #ECDAB9;
                     }
                   }
                   .chess-move-31 .from {
@@ -2711,9 +2718,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #ECDAB9;
-                      left: 0px;
-                      top: 80px;
+                      background-color: #C5A076;
+                      left: 40px;
+                      top: 0px;
                     }
                   }
                   .chess-move-31 .to {
@@ -2722,8 +2729,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-32">
-                        <div class="from" style="left: 0px; top: 0px;">♗</div>
-                        <div class="to" style="left: 0px; top: 0px;">♗</div>
+                        <div class="from" style="left: 120px; top: 200px;">♙</div>
+                        <div class="to" style="left: 120px; top: 200px;">♙</div>
                         <style>@keyframes chess-move-32-from {
                     100% {
                       opacity: 1;
@@ -2745,8 +2752,8 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #ECDAB9;
-                      left: 160px;
+                      background-color: #C5A076;
+                      left: 120px;
                       top: 160px;
                     }
                   }
@@ -2756,8 +2763,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-33">
-                        <div class="from" style="left: 0px; top: 80px;">♞</div>
-                        <div class="to" style="left: 0px; top: 80px;">♞</div>
+                        <div class="from" style="left: 160px; top: 0px;">♚</div>
+                        <div class="to" style="left: 160px; top: 0px;">♚</div>
                         <style>@keyframes chess-move-33-from {
                     100% {
                       opacity: 1;
@@ -2779,9 +2786,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #C5A076;
-                      left: 40px;
-                      top: 160px;
+                      background-color: #ECDAB9;
+                      left: 240px;
+                      top: 0px;
                     }
                   }
                   .chess-move-33 .to {
@@ -2790,8 +2797,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-34">
-                        <div class="from" style="left: 160px; top: 280px;">♘</div>
-                        <div class="to" style="left: 160px; top: 280px;">♘</div>
+                        <div class="from" style="left: 120px; top: 160px;">♙</div>
+                        <div class="to" style="left: 120px; top: 160px;">♙</div>
                         <style>@keyframes chess-move-34-from {
                     100% {
                       opacity: 1;
@@ -2813,9 +2820,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #ECDAB9;
-                      left: 120px;
-                      top: 200px;
+                      background-color: #C5A076;
+                      left: 160px;
+                      top: 120px;
                     }
                   }
                   .chess-move-34 .to {
@@ -2824,8 +2831,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-35">
-                        <div class="from" style="left: 40px; top: 160px;">♞</div>
-                        <div class="to" style="left: 40px; top: 160px;">♞</div>
+                        <div class="from" style="left: 80px; top: 40px;">♟︎</div>
+                        <div class="to" style="left: 80px; top: 40px;">♟︎</div>
                         <style>@keyframes chess-move-35-from {
                     100% {
                       opacity: 1;
@@ -2847,9 +2854,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #ECDAB9;
-                      left: 120px;
-                      top: 200px;
+                      background-color: #C5A076;
+                      left: 80px;
+                      top: 120px;
                     }
                   }
                   .chess-move-35 .to {
@@ -2858,13 +2865,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-36">
-                        <div class="from" style="left: 160px; top: 160px;">♗</div>
-                        <div class="to" style="left: 160px; top: 160px;">♗</div>
+                        <div class="from" style="left: 160px; top: 120px;">♙</div>
+                        <div class="to" style="left: 160px; top: 120px;">♙</div>
                         <style>@keyframes chess-move-36-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #ECDAB9;
+                      background-color: #C5A076;
                     }
                   }
                   .chess-move-36 .from {
@@ -2881,9 +2888,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #ECDAB9;
-                      left: 120px;
-                      top: 200px;
+                      background-color: #C5A076;
+                      left: 200px;
+                      top: 80px;
                     }
                   }
                   .chess-move-36 .to {
@@ -2892,8 +2899,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-37">
-                        <div class="from" style="left: 120px; top: 0px;">♛</div>
-                        <div class="to" style="left: 120px; top: 0px;">♛</div>
+                        <div class="from" style="left: 240px; top: 40px;">♟︎</div>
+                        <div class="to" style="left: 240px; top: 40px;">♟︎</div>
                         <style>@keyframes chess-move-37-from {
                     100% {
                       opacity: 1;
@@ -2916,8 +2923,8 @@
                     100% {
                       opacity: 1;
                       background-color: #C5A076;
-                      left: 120px;
-                      top: 160px;
+                      left: 200px;
+                      top: 80px;
                     }
                   }
                   .chess-move-37 .to {
@@ -2926,13 +2933,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-38">
-                        <div class="from" style="left: 120px; top: 240px;">♕</div>
-                        <div class="to" style="left: 120px; top: 240px;">♕</div>
+                        <div class="from" style="left: 40px; top: 200px;">♕</div>
+                        <div class="to" style="left: 40px; top: 200px;">♕</div>
                         <style>@keyframes chess-move-38-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #C5A076;
+                      background-color: #ECDAB9;
                     }
                   }
                   .chess-move-38 .from {
@@ -2949,9 +2956,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #C5A076;
-                      left: 80px;
-                      top: 200px;
+                      background-color: #ECDAB9;
+                      left: 120px;
+                      top: 120px;
                     }
                   }
                   .chess-move-38 .to {
@@ -2960,8 +2967,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-39">
-                        <div class="from" style="left: 120px; top: 160px;">♛</div>
-                        <div class="to" style="left: 120px; top: 160px;">♛</div>
+                        <div class="from" style="left: 80px; top: 120px;">♟︎</div>
+                        <div class="to" style="left: 80px; top: 120px;">♟︎</div>
                         <style>@keyframes chess-move-39-from {
                     100% {
                       opacity: 1;
@@ -2983,8 +2990,8 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #ECDAB9;
-                      left: 240px;
+                      background-color: #C5A076;
+                      left: 40px;
                       top: 160px;
                     }
                   }
@@ -2994,8 +3001,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-40">
-                        <div class="from" style="left: 240px; top: 200px;">♗</div>
-                        <div class="to" style="left: 240px; top: 200px;">♗</div>
+                        <div class="from" style="left: 0px; top: 200px;">♙</div>
+                        <div class="to" style="left: 0px; top: 200px;">♙</div>
                         <style>@keyframes chess-move-40-from {
                     100% {
                       opacity: 1;
@@ -3018,8 +3025,8 @@
                     100% {
                       opacity: 1;
                       background-color: #C5A076;
-                      left: 160px;
-                      top: 120px;
+                      left: 40px;
+                      top: 160px;
                     }
                   }
                   .chess-move-40 .to {
@@ -3028,13 +3035,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-41">
-                        <div class="from" style="left: 200px; top: 0px;">♜</div>
-                        <div class="to" style="left: 200px; top: 0px;">♜</div>
+                        <div class="from" style="left: 0px; top: 80px;">♝</div>
+                        <div class="to" style="left: 0px; top: 80px;">♝</div>
                         <style>@keyframes chess-move-41-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #C5A076;
+                      background-color: #ECDAB9;
                     }
                   }
                   .chess-move-41 .from {
@@ -3051,9 +3058,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #C5A076;
-                      left: 120px;
-                      top: 0px;
+                      background-color: #ECDAB9;
+                      left: 40px;
+                      top: 40px;
                     }
                   }
                   .chess-move-41 .to {
@@ -3062,13 +3069,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-42">
-                        <div class="from" style="left: 160px; top: 120px;">♗</div>
-                        <div class="to" style="left: 160px; top: 120px;">♗</div>
+                        <div class="from" style="left: 120px; top: 120px;">♕</div>
+                        <div class="to" style="left: 120px; top: 120px;">♕</div>
                         <style>@keyframes chess-move-42-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #C5A076;
+                      background-color: #ECDAB9;
                     }
                   }
                   .chess-move-42 .from {
@@ -3086,8 +3093,8 @@
                     100% {
                       opacity: 1;
                       background-color: #C5A076;
-                      left: 240px;
-                      top: 40px;
+                      left: 120px;
+                      top: 160px;
                     }
                   }
                   .chess-move-42 .to {
@@ -3096,13 +3103,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-43">
-                        <div class="from" style="left: 240px; top: 160px;">♛</div>
-                        <div class="to" style="left: 240px; top: 160px;">♛</div>
+                        <div class="from" style="left: 40px; top: 0px;">♜</div>
+                        <div class="to" style="left: 40px; top: 0px;">♜</div>
                         <style>@keyframes chess-move-43-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #ECDAB9;
+                      background-color: #C5A076;
                     }
                   }
                   .chess-move-43 .from {
@@ -3119,9 +3126,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #ECDAB9;
-                      left: 160px;
-                      top: 160px;
+                      background-color: #C5A076;
+                      left: 120px;
+                      top: 0px;
                     }
                   }
                   .chess-move-43 .to {
@@ -3130,8 +3137,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-44">
-                        <div class="from" style="left: 40px; top: 280px;">♘</div>
-                        <div class="to" style="left: 40px; top: 280px;">♘</div>
+                        <div class="from" style="left: 200px; top: 200px;">♘</div>
+                        <div class="to" style="left: 200px; top: 200px;">♘</div>
                         <style>@keyframes chess-move-44-from {
                     100% {
                       opacity: 1;
@@ -3164,13 +3171,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-45">
-                        <div class="from" style="left: 160px; top: 160px;">♛</div>
-                        <div class="to" style="left: 160px; top: 160px;">♛</div>
+                        <div class="from" style="left: 160px; top: 40px;">♛</div>
+                        <div class="to" style="left: 160px; top: 40px;">♛</div>
                         <style>@keyframes chess-move-45-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #ECDAB9;
+                      background-color: #C5A076;
                     }
                   }
                   .chess-move-45 .from {
@@ -3189,7 +3196,7 @@
                       opacity: 1;
                       background-color: #C5A076;
                       left: 160px;
-                      top: 280px;
+                      top: 120px;
                     }
                   }
                   .chess-move-45 .to {
@@ -3198,13 +3205,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-46">
-                        <div class="from" style="left: 120px; top: 200px;">♗</div>
-                        <div class="to" style="left: 120px; top: 200px;">♗</div>
+                        <div class="from" style="left: 120px; top: 160px;">♕</div>
+                        <div class="to" style="left: 120px; top: 160px;">♕</div>
                         <style>@keyframes chess-move-46-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #ECDAB9;
+                      background-color: #C5A076;
                     }
                   }
                   .chess-move-46 .from {
@@ -3221,9 +3228,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #ECDAB9;
-                      left: 200px;
-                      top: 280px;
+                      background-color: #C5A076;
+                      left: 0px;
+                      top: 40px;
                     }
                   }
                   .chess-move-46 .to {
@@ -3232,13 +3239,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-47">
-                        <div class="from" style="left: 160px; top: 280px;">♛</div>
-                        <div class="to" style="left: 160px; top: 280px;">♛</div>
+                        <div class="from" style="left: 40px; top: 40px;">♝</div>
+                        <div class="to" style="left: 40px; top: 40px;">♝</div>
                         <style>@keyframes chess-move-47-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #C5A076;
+                      background-color: #ECDAB9;
                     }
                   }
                   .chess-move-47 .from {
@@ -3255,9 +3262,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #C5A076;
-                      left: 0px;
-                      top: 280px;
+                      background-color: #ECDAB9;
+                      left: 160px;
+                      top: 160px;
                     }
                   }
                   .chess-move-47 .to {
@@ -3266,8 +3273,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-48">
-                        <div class="from" style="left: 240px; top: 40px;">♗</div>
-                        <div class="to" style="left: 240px; top: 40px;">♗</div>
+                        <div class="from" style="left: 120px; top: 240px;">♘</div>
+                        <div class="to" style="left: 120px; top: 240px;">♘</div>
                         <style>@keyframes chess-move-48-from {
                     100% {
                       opacity: 1;
@@ -3289,9 +3296,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #C5A076;
-                      left: 200px;
-                      top: 80px;
+                      background-color: #ECDAB9;
+                      left: 160px;
+                      top: 160px;
                     }
                   }
                   .chess-move-48 .to {
@@ -3323,9 +3330,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #C5A076;
-                      left: 120px;
-                      top: 80px;
+                      background-color: #ECDAB9;
+                      left: 0px;
+                      top: 0px;
                     }
                   }
                   .chess-move-49 .to {
@@ -3334,8 +3341,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-50">
-                        <div class="from" style="left: 80px; top: 200px;">♕</div>
-                        <div class="to" style="left: 80px; top: 200px;">♕</div>
+                        <div class="from" style="left: 0px; top: 40px;">♕</div>
+                        <div class="to" style="left: 0px; top: 40px;">♕</div>
                         <style>@keyframes chess-move-50-from {
                     100% {
                       opacity: 1;
@@ -3357,9 +3364,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #ECDAB9;
-                      left: 40px;
-                      top: 200px;
+                      background-color: #C5A076;
+                      left: 120px;
+                      top: 160px;
                     }
                   }
                   .chess-move-50 .to {
@@ -3368,8 +3375,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-51">
-                        <div class="from" style="left: 120px; top: 80px;">♜</div>
-                        <div class="to" style="left: 120px; top: 80px;">♜</div>
+                        <div class="from" style="left: 160px; top: 120px;">♛</div>
+                        <div class="to" style="left: 160px; top: 120px;">♛</div>
                         <style>@keyframes chess-move-51-from {
                     100% {
                       opacity: 1;
@@ -3393,7 +3400,7 @@
                       opacity: 1;
                       background-color: #C5A076;
                       left: 120px;
-                      top: 240px;
+                      top: 160px;
                     }
                   }
                   .chess-move-51 .to {
@@ -3402,13 +3409,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-52">
-                        <div class="from" style="left: 280px; top: 240px;">♙</div>
-                        <div class="to" style="left: 280px; top: 240px;">♙</div>
+                        <div class="from" style="left: 120px; top: 280px;">♖</div>
+                        <div class="to" style="left: 120px; top: 280px;">♖</div>
                         <style>@keyframes chess-move-52-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #C5A076;
+                      background-color: #ECDAB9;
                     }
                   }
                   .chess-move-52 .from {
@@ -3425,9 +3432,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #ECDAB9;
-                      left: 280px;
-                      top: 200px;
+                      background-color: #C5A076;
+                      left: 120px;
+                      top: 160px;
                     }
                   }
                   .chess-move-52 .to {
@@ -3436,13 +3443,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-53">
-                        <div class="from" style="left: 120px; top: 240px;">♜</div>
-                        <div class="to" style="left: 120px; top: 240px;">♜</div>
+                        <div class="from" style="left: 0px; top: 0px;">♜</div>
+                        <div class="to" style="left: 0px; top: 0px;">♜</div>
                         <style>@keyframes chess-move-53-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #C5A076;
+                      background-color: #ECDAB9;
                     }
                   }
                   .chess-move-53 .from {
@@ -3460,8 +3467,8 @@
                     100% {
                       opacity: 1;
                       background-color: #ECDAB9;
-                      left: 120px;
-                      top: 280px;
+                      left: 0px;
+                      top: 240px;
                     }
                   }
                   .chess-move-53 .to {
@@ -3470,13 +3477,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-54">
-                        <div class="from" style="left: 240px; top: 280px;">♔</div>
-                        <div class="to" style="left: 240px; top: 280px;">♔</div>
+                        <div class="from" style="left: 160px; top: 160px;">♘</div>
+                        <div class="to" style="left: 160px; top: 160px;">♘</div>
                         <style>@keyframes chess-move-54-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #C5A076;
+                      background-color: #ECDAB9;
                     }
                   }
                   .chess-move-54 .from {
@@ -3494,8 +3501,8 @@
                     100% {
                       opacity: 1;
                       background-color: #C5A076;
-                      left: 280px;
-                      top: 240px;
+                      left: 200px;
+                      top: 80px;
                     }
                   }
                   .chess-move-54 .to {
@@ -3504,8 +3511,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-55">
-                        <div class="from" style="left: 120px; top: 280px;">♜</div>
-                        <div class="to" style="left: 120px; top: 280px;">♜</div>
+                        <div class="from" style="left: 240px; top: 0px;">♚</div>
+                        <div class="to" style="left: 240px; top: 0px;">♚</div>
                         <style>@keyframes chess-move-55-from {
                     100% {
                       opacity: 1;
@@ -3527,9 +3534,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #ECDAB9;
-                      left: 200px;
-                      top: 280px;
+                      background-color: #C5A076;
+                      left: 240px;
+                      top: 40px;
                     }
                   }
                   .chess-move-55 .to {
@@ -3538,13 +3545,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-56">
-                        <div class="from" style="left: 40px; top: 200px;">♕</div>
-                        <div class="to" style="left: 40px; top: 200px;">♕</div>
+                        <div class="from" style="left: 200px; top: 80px;">♘</div>
+                        <div class="to" style="left: 200px; top: 80px;">♘</div>
                         <style>@keyframes chess-move-56-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #ECDAB9;
+                      background-color: #C5A076;
                     }
                   }
                   .chess-move-56 .from {
@@ -3561,9 +3568,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #C5A076;
-                      left: 160px;
-                      top: 200px;
+                      background-color: #ECDAB9;
+                      left: 280px;
+                      top: 120px;
                     }
                   }
                   .chess-move-56 .to {
@@ -3572,13 +3579,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-57">
-                        <div class="from" style="left: 240px; top: 0px;">♚</div>
-                        <div class="to" style="left: 240px; top: 0px;">♚</div>
+                        <div class="from" style="left: 240px; top: 40px;">♚</div>
+                        <div class="to" style="left: 240px; top: 40px;">♚</div>
                         <style>@keyframes chess-move-57-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #ECDAB9;
+                      background-color: #C5A076;
                     }
                   }
                   .chess-move-57 .from {
@@ -3595,9 +3602,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #C5A076;
-                      left: 200px;
-                      top: 0px;
+                      background-color: #ECDAB9;
+                      left: 240px;
+                      top: 80px;
                     }
                   }
                   .chess-move-57 .to {
@@ -3606,13 +3613,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-58">
-                        <div class="from" style="left: 160px; top: 200px;">♕</div>
-                        <div class="to" style="left: 160px; top: 200px;">♕</div>
+                        <div class="from" style="left: 280px; top: 120px;">♘</div>
+                        <div class="to" style="left: 280px; top: 120px;">♘</div>
                         <style>@keyframes chess-move-58-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #C5A076;
+                      background-color: #ECDAB9;
                     }
                   }
                   .chess-move-58 .from {
@@ -3630,8 +3637,8 @@
                     100% {
                       opacity: 1;
                       background-color: #C5A076;
-                      left: 280px;
-                      top: 80px;
+                      left: 200px;
+                      top: 160px;
                     }
                   }
                   .chess-move-58 .to {
@@ -3640,13 +3647,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-59">
-                        <div class="from" style="left: 200px; top: 0px;">♚</div>
-                        <div class="to" style="left: 200px; top: 0px;">♚</div>
+                        <div class="from" style="left: 240px; top: 80px;">♚</div>
+                        <div class="to" style="left: 240px; top: 80px;">♚</div>
                         <style>@keyframes chess-move-59-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #C5A076;
+                      background-color: #ECDAB9;
                     }
                   }
                   .chess-move-59 .from {
@@ -3664,8 +3671,8 @@
                     100% {
                       opacity: 1;
                       background-color: #ECDAB9;
-                      left: 160px;
-                      top: 0px;
+                      left: 200px;
+                      top: 120px;
                     }
                   }
                   .chess-move-59 .to {
@@ -3674,8 +3681,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-60">
-                        <div class="from" style="left: 280px; top: 80px;">♕</div>
-                        <div class="to" style="left: 280px; top: 80px;">♕</div>
+                        <div class="from" style="left: 160px; top: 280px;">♖</div>
+                        <div class="to" style="left: 160px; top: 280px;">♖</div>
                         <style>@keyframes chess-move-60-from {
                     100% {
                       opacity: 1;
@@ -3697,9 +3704,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #C5A076;
-                      left: 240px;
-                      top: 40px;
+                      background-color: #ECDAB9;
+                      left: 40px;
+                      top: 280px;
                     }
                   }
                   .chess-move-60 .to {
@@ -3708,8 +3715,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-61">
-                        <div class="from" style="left: 0px; top: 280px;">♛</div>
-                        <div class="to" style="left: 0px; top: 280px;">♛</div>
+                        <div class="from" style="left: 200px; top: 0px;">♜</div>
+                        <div class="to" style="left: 200px; top: 0px;">♜</div>
                         <style>@keyframes chess-move-61-from {
                     100% {
                       opacity: 1;
@@ -3731,9 +3738,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #C5A076;
-                      left: 80px;
-                      top: 280px;
+                      background-color: #ECDAB9;
+                      left: 0px;
+                      top: 0px;
                     }
                   }
                   .chess-move-61 .to {
@@ -3742,8 +3749,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-62">
-                        <div class="from" style="left: 240px; top: 40px;">♕</div>
-                        <div class="to" style="left: 240px; top: 40px;">♕</div>
+                        <div class="from" style="left: 200px; top: 160px;">♘</div>
+                        <div class="to" style="left: 200px; top: 160px;">♘</div>
                         <style>@keyframes chess-move-62-from {
                     100% {
                       opacity: 1;
@@ -3766,8 +3773,8 @@
                     100% {
                       opacity: 1;
                       background-color: #ECDAB9;
-                      left: 240px;
-                      top: 0px;
+                      left: 160px;
+                      top: 240px;
                     }
                   }
                   .chess-move-62 .to {
@@ -3776,8 +3783,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-63">
-                        <div class="from" style="left: 160px; top: 0px;">♚</div>
-                        <div class="to" style="left: 160px; top: 0px;">♚</div>
+                        <div class="from" style="left: 0px; top: 240px;">♜</div>
+                        <div class="to" style="left: 0px; top: 240px;">♜</div>
                         <style>@keyframes chess-move-63-from {
                     100% {
                       opacity: 1;
@@ -3799,9 +3806,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #ECDAB9;
-                      left: 120px;
-                      top: 40px;
+                      background-color: #C5A076;
+                      left: 0px;
+                      top: 280px;
                     }
                   }
                   .chess-move-63 .to {
@@ -3810,8 +3817,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-64">
-                        <div class="from" style="left: 240px; top: 0px;">♕</div>
-                        <div class="to" style="left: 240px; top: 0px;">♕</div>
+                        <div class="from" style="left: 160px; top: 240px;">♘</div>
+                        <div class="to" style="left: 160px; top: 240px;">♘</div>
                         <style>@keyframes chess-move-64-from {
                     100% {
                       opacity: 1;
@@ -3834,8 +3841,8 @@
                     100% {
                       opacity: 1;
                       background-color: #C5A076;
-                      left: 120px;
-                      top: 0px;
+                      left: 80px;
+                      top: 200px;
                     }
                   }
                   .chess-move-64 .to {
@@ -3844,8 +3851,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-65">
-                        <div class="from" style="left: 120px; top: 40px;">♚</div>
-                        <div class="to" style="left: 120px; top: 40px;">♚</div>
+                        <div class="from" style="left: 200px; top: 120px;">♚</div>
+                        <div class="to" style="left: 200px; top: 120px;">♚</div>
                         <style>@keyframes chess-move-65-from {
                     100% {
                       opacity: 1;
@@ -3867,9 +3874,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #ECDAB9;
-                      left: 80px;
-                      top: 80px;
+                      background-color: #C5A076;
+                      left: 160px;
+                      top: 120px;
                     }
                   }
                   .chess-move-65 .to {
@@ -3878,13 +3885,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-66">
-                        <div class="from" style="left: 120px; top: 0px;">♕</div>
-                        <div class="to" style="left: 120px; top: 0px;">♕</div>
+                        <div class="from" style="left: 40px; top: 280px;">♖</div>
+                        <div class="to" style="left: 40px; top: 280px;">♖</div>
                         <style>@keyframes chess-move-66-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #C5A076;
+                      background-color: #ECDAB9;
                     }
                   }
                   .chess-move-66 .from {
@@ -3901,9 +3908,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #ECDAB9;
-                      left: 80px;
-                      top: 0px;
+                      background-color: #C5A076;
+                      left: 0px;
+                      top: 280px;
                     }
                   }
                   .chess-move-66 .to {
@@ -3912,8 +3919,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-67">
-                        <div class="from" style="left: 80px; top: 80px;">♚</div>
-                        <div class="to" style="left: 80px; top: 80px;">♚</div>
+                        <div class="from" style="left: 0px; top: 0px;">♜</div>
+                        <div class="to" style="left: 0px; top: 0px;">♜</div>
                         <style>@keyframes chess-move-67-from {
                     100% {
                       opacity: 1;
@@ -3936,8 +3943,8 @@
                     100% {
                       opacity: 1;
                       background-color: #C5A076;
-                      left: 120px;
-                      top: 80px;
+                      left: 0px;
+                      top: 280px;
                     }
                   }
                   .chess-move-67 .to {
@@ -3946,13 +3953,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-68">
-                        <div class="from" style="left: 80px; top: 0px;">♕</div>
-                        <div class="to" style="left: 80px; top: 0px;">♕</div>
+                        <div class="from" style="left: 120px; top: 160px;">♖</div>
+                        <div class="to" style="left: 120px; top: 160px;">♖</div>
                         <style>@keyframes chess-move-68-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #ECDAB9;
+                      background-color: #C5A076;
                     }
                   }
                   .chess-move-68 .from {
@@ -3969,9 +3976,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #C5A076;
-                      left: 40px;
-                      top: 0px;
+                      background-color: #ECDAB9;
+                      left: 120px;
+                      top: 280px;
                     }
                   }
                   .chess-move-68 .to {
@@ -3980,8 +3987,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-69">
-                        <div class="from" style="left: 120px; top: 80px;">♚</div>
-                        <div class="to" style="left: 120px; top: 80px;">♚</div>
+                        <div class="from" style="left: 0px; top: 280px;">♜</div>
+                        <div class="to" style="left: 0px; top: 280px;">♜</div>
                         <style>@keyframes chess-move-69-from {
                     100% {
                       opacity: 1;
@@ -4003,9 +4010,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #C5A076;
-                      left: 80px;
-                      top: 120px;
+                      background-color: #ECDAB9;
+                      left: 120px;
+                      top: 280px;
                     }
                   }
                   .chess-move-69 .to {
@@ -4014,8 +4021,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-70">
-                        <div class="from" style="left: 40px; top: 0px;">♕</div>
-                        <div class="to" style="left: 40px; top: 0px;">♕</div>
+                        <div class="from" style="left: 80px; top: 200px;">♘</div>
+                        <div class="to" style="left: 80px; top: 200px;">♘</div>
                         <style>@keyframes chess-move-70-from {
                     100% {
                       opacity: 1;
@@ -4037,9 +4044,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #C5A076;
-                      left: 80px;
-                      top: 40px;
+                      background-color: #ECDAB9;
+                      left: 120px;
+                      top: 280px;
                     }
                   }
                   .chess-move-70 .to {
@@ -4048,8 +4055,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-71">
-                        <div class="from" style="left: 80px; top: 120px;">♚</div>
-                        <div class="to" style="left: 80px; top: 120px;">♚</div>
+                        <div class="from" style="left: 160px; top: 120px;">♚</div>
+                        <div class="to" style="left: 160px; top: 120px;">♚</div>
                         <style>@keyframes chess-move-71-from {
                     100% {
                       opacity: 1;
@@ -4072,7 +4079,7 @@
                     100% {
                       opacity: 1;
                       background-color: #C5A076;
-                      left: 40px;
+                      left: 120px;
                       top: 160px;
                     }
                   }
@@ -4082,8 +4089,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-72">
-                        <div class="from" style="left: 200px; top: 80px;">♗</div>
-                        <div class="to" style="left: 200px; top: 80px;">♗</div>
+                        <div class="from" style="left: 280px; top: 240px;">♙</div>
+                        <div class="to" style="left: 280px; top: 240px;">♙</div>
                         <style>@keyframes chess-move-72-from {
                     100% {
                       opacity: 1;
@@ -4106,8 +4113,8 @@
                     100% {
                       opacity: 1;
                       background-color: #C5A076;
-                      left: 160px;
-                      top: 40px;
+                      left: 280px;
+                      top: 160px;
                     }
                   }
                   .chess-move-72 .to {
@@ -4116,8 +4123,8 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-73">
-                        <div class="from" style="left: 40px; top: 160px;">♚</div>
-                        <div class="to" style="left: 40px; top: 160px;">♚</div>
+                        <div class="from" style="left: 120px; top: 160px;">♚</div>
+                        <div class="to" style="left: 120px; top: 160px;">♚</div>
                         <style>@keyframes chess-move-73-from {
                     100% {
                       opacity: 1;
@@ -4139,9 +4146,9 @@
                     }
                     100% {
                       opacity: 1;
-                      background-color: #C5A076;
-                      left: 0px;
-                      top: 120px;
+                      background-color: #ECDAB9;
+                      left: 120px;
+                      top: 200px;
                     }
                   }
                   .chess-move-73 .to {
@@ -4150,13 +4157,13 @@
                   }</style>
                     </div>
                     <div class="chess-move chess-move-74">
-                        <div class="from" style="left: 80px; top: 40px;">♕</div>
-                        <div class="to" style="left: 80px; top: 40px;">♕</div>
+                        <div class="from" style="left: 120px; top: 280px;">♘</div>
+                        <div class="to" style="left: 120px; top: 280px;">♘</div>
                         <style>@keyframes chess-move-74-from {
                     100% {
                       opacity: 1;
                       color: transparent;
-                      background-color: #C5A076;
+                      background-color: #ECDAB9;
                     }
                   }
                   .chess-move-74 .from {
@@ -4174,13 +4181,761 @@
                     100% {
                       opacity: 1;
                       background-color: #C5A076;
-                      left: 0px;
-                      top: 40px;
+                      left: 160px;
+                      top: 200px;
                     }
                   }
                   .chess-move-74 .to {
                     animation-name: chess-move-74-to;
                     animation-delay: 47.4s;
+                  }</style>
+                    </div>
+                    <div class="chess-move chess-move-75">
+                        <div class="from" style="left: 120px; top: 200px;">♚</div>
+                        <div class="to" style="left: 120px; top: 200px;">♚</div>
+                        <style>@keyframes chess-move-75-from {
+                    100% {
+                      opacity: 1;
+                      color: transparent;
+                      background-color: #ECDAB9;
+                    }
+                  }
+                  .chess-move-75 .from {
+                    animation-name: chess-move-75-from;
+                    animation-delay: 48s;
+                  }
+
+                  @keyframes chess-move-75-to {
+                    1% {
+                      opacity: 1;
+                    }
+                    99% {
+                      background-color: transparent;
+                    }
+                    100% {
+                      opacity: 1;
+                      background-color: #C5A076;
+                      left: 120px;
+                      top: 240px;
+                    }
+                  }
+                  .chess-move-75 .to {
+                    animation-name: chess-move-75-to;
+                    animation-delay: 48s;
+                  }</style>
+                    </div>
+                    <div class="chess-move chess-move-76">
+                        <div class="from" style="left: 40px; top: 160px;">♙</div>
+                        <div class="to" style="left: 40px; top: 160px;">♙</div>
+                        <style>@keyframes chess-move-76-from {
+                    100% {
+                      opacity: 1;
+                      color: transparent;
+                      background-color: #C5A076;
+                    }
+                  }
+                  .chess-move-76 .from {
+                    animation-name: chess-move-76-from;
+                    animation-delay: 48.6s;
+                  }
+
+                  @keyframes chess-move-76-to {
+                    1% {
+                      opacity: 1;
+                    }
+                    99% {
+                      background-color: transparent;
+                    }
+                    100% {
+                      opacity: 1;
+                      background-color: #ECDAB9;
+                      left: 40px;
+                      top: 120px;
+                    }
+                  }
+                  .chess-move-76 .to {
+                    animation-name: chess-move-76-to;
+                    animation-delay: 48.6s;
+                  }</style>
+                    </div>
+                    <div class="chess-move chess-move-77">
+                        <div class="from" style="left: 120px; top: 240px;">♚</div>
+                        <div class="to" style="left: 120px; top: 240px;">♚</div>
+                        <style>@keyframes chess-move-77-from {
+                    100% {
+                      opacity: 1;
+                      color: transparent;
+                      background-color: #C5A076;
+                    }
+                  }
+                  .chess-move-77 .from {
+                    animation-name: chess-move-77-from;
+                    animation-delay: 49.199999999999996s;
+                  }
+
+                  @keyframes chess-move-77-to {
+                    1% {
+                      opacity: 1;
+                    }
+                    99% {
+                      background-color: transparent;
+                    }
+                    100% {
+                      opacity: 1;
+                      background-color: #C5A076;
+                      left: 80px;
+                      top: 280px;
+                    }
+                  }
+                  .chess-move-77 .to {
+                    animation-name: chess-move-77-to;
+                    animation-delay: 49.199999999999996s;
+                  }</style>
+                    </div>
+                    <div class="chess-move chess-move-78">
+                        <div class="from" style="left: 40px; top: 120px;">♙</div>
+                        <div class="to" style="left: 40px; top: 120px;">♙</div>
+                        <style>@keyframes chess-move-78-from {
+                    100% {
+                      opacity: 1;
+                      color: transparent;
+                      background-color: #ECDAB9;
+                    }
+                  }
+                  .chess-move-78 .from {
+                    animation-name: chess-move-78-from;
+                    animation-delay: 49.8s;
+                  }
+
+                  @keyframes chess-move-78-to {
+                    1% {
+                      opacity: 1;
+                    }
+                    99% {
+                      background-color: transparent;
+                    }
+                    100% {
+                      opacity: 1;
+                      background-color: #C5A076;
+                      left: 40px;
+                      top: 80px;
+                    }
+                  }
+                  .chess-move-78 .to {
+                    animation-name: chess-move-78-to;
+                    animation-delay: 49.8s;
+                  }</style>
+                    </div>
+                    <div class="chess-move chess-move-79">
+                        <div class="from" style="left: 80px; top: 280px;">♚</div>
+                        <div class="to" style="left: 80px; top: 280px;">♚</div>
+                        <style>@keyframes chess-move-79-from {
+                    100% {
+                      opacity: 1;
+                      color: transparent;
+                      background-color: #C5A076;
+                    }
+                  }
+                  .chess-move-79 .from {
+                    animation-name: chess-move-79-from;
+                    animation-delay: 50.4s;
+                  }
+
+                  @keyframes chess-move-79-to {
+                    1% {
+                      opacity: 1;
+                    }
+                    99% {
+                      background-color: transparent;
+                    }
+                    100% {
+                      opacity: 1;
+                      background-color: #C5A076;
+                      left: 40px;
+                      top: 240px;
+                    }
+                  }
+                  .chess-move-79 .to {
+                    animation-name: chess-move-79-to;
+                    animation-delay: 50.4s;
+                  }</style>
+                    </div>
+                    <div class="chess-move chess-move-80">
+                        <div class="from" style="left: 40px; top: 80px;">♙</div>
+                        <div class="to" style="left: 40px; top: 80px;">♙</div>
+                        <style>@keyframes chess-move-80-from {
+                    100% {
+                      opacity: 1;
+                      color: transparent;
+                      background-color: #C5A076;
+                    }
+                  }
+                  .chess-move-80 .from {
+                    animation-name: chess-move-80-from;
+                    animation-delay: 51s;
+                  }
+
+                  @keyframes chess-move-80-to {
+                    1% {
+                      opacity: 1;
+                    }
+                    99% {
+                      background-color: transparent;
+                    }
+                    100% {
+                      opacity: 1;
+                      background-color: #ECDAB9;
+                      left: 40px;
+                      top: 40px;
+                    }
+                  }
+                  .chess-move-80 .to {
+                    animation-name: chess-move-80-to;
+                    animation-delay: 51s;
+                  }</style>
+                    </div>
+                    <div class="chess-move chess-move-81">
+                        <div class="from" style="left: 120px; top: 80px;">♟︎</div>
+                        <div class="to" style="left: 120px; top: 80px;">♟︎</div>
+                        <style>@keyframes chess-move-81-from {
+                    100% {
+                      opacity: 1;
+                      color: transparent;
+                      background-color: #C5A076;
+                    }
+                  }
+                  .chess-move-81 .from {
+                    animation-name: chess-move-81-from;
+                    animation-delay: 51.6s;
+                  }
+
+                  @keyframes chess-move-81-to {
+                    1% {
+                      opacity: 1;
+                    }
+                    99% {
+                      background-color: transparent;
+                    }
+                    100% {
+                      opacity: 1;
+                      background-color: #ECDAB9;
+                      left: 120px;
+                      top: 120px;
+                    }
+                  }
+                  .chess-move-81 .to {
+                    animation-name: chess-move-81-to;
+                    animation-delay: 51.6s;
+                  }</style>
+                    </div>
+                    <div class="chess-move chess-move-82">
+                        <div class="from" style="left: 40px; top: 40px;">♙</div>
+                        <div class="to" style="left: 40px; top: 40px;">♙</div>
+                        <style>@keyframes chess-move-82-from {
+                    100% {
+                      opacity: 1;
+                      color: transparent;
+                      background-color: #ECDAB9;
+                    }
+                  }
+                  .chess-move-82 .from {
+                    animation-name: chess-move-82-from;
+                    animation-delay: 52.199999999999996s;
+                  }
+
+                  @keyframes chess-move-82-to {
+                    1% {
+                      opacity: 1;
+                    }
+                    99% {
+                      background-color: transparent;
+                    }
+                    100% {
+                      opacity: 1;
+                      background-color: #C5A076;
+                      left: 40px;
+                      top: 0px;
+                    }
+                  }
+                  .chess-move-82 .to {
+                    animation-name: chess-move-82-to;
+                    animation-delay: 52.199999999999996s;
+                  }</style>
+                    </div>
+                    <div class="chess-move chess-move-83">
+                        <div class="from" style="left: 40px; top: 240px;">♚</div>
+                        <div class="to" style="left: 40px; top: 240px;">♚</div>
+                        <style>@keyframes chess-move-83-from {
+                    100% {
+                      opacity: 1;
+                      color: transparent;
+                      background-color: #C5A076;
+                    }
+                  }
+                  .chess-move-83 .from {
+                    animation-name: chess-move-83-from;
+                    animation-delay: 52.8s;
+                  }
+
+                  @keyframes chess-move-83-to {
+                    1% {
+                      opacity: 1;
+                    }
+                    99% {
+                      background-color: transparent;
+                    }
+                    100% {
+                      opacity: 1;
+                      background-color: #C5A076;
+                      left: 80px;
+                      top: 200px;
+                    }
+                  }
+                  .chess-move-83 .to {
+                    animation-name: chess-move-83-to;
+                    animation-delay: 52.8s;
+                  }</style>
+                    </div>
+                    <div class="chess-move chess-move-84">
+                        <div class="from" style="left: 40px; top: 0px;">♕</div>
+                        <div class="to" style="left: 40px; top: 0px;">♕</div>
+                        <style>@keyframes chess-move-84-from {
+                    100% {
+                      opacity: 1;
+                      color: transparent;
+                      background-color: #C5A076;
+                    }
+                  }
+                  .chess-move-84 .from {
+                    animation-name: chess-move-84-from;
+                    animation-delay: 53.4s;
+                  }
+
+                  @keyframes chess-move-84-to {
+                    1% {
+                      opacity: 1;
+                    }
+                    99% {
+                      background-color: transparent;
+                    }
+                    100% {
+                      opacity: 1;
+                      background-color: #C5A076;
+                      left: 160px;
+                      top: 120px;
+                    }
+                  }
+                  .chess-move-84 .to {
+                    animation-name: chess-move-84-to;
+                    animation-delay: 53.4s;
+                  }</style>
+                    </div>
+                    <div class="chess-move chess-move-85">
+                        <div class="from" style="left: 120px; top: 120px;">♟︎</div>
+                        <div class="to" style="left: 120px; top: 120px;">♟︎</div>
+                        <style>@keyframes chess-move-85-from {
+                    100% {
+                      opacity: 1;
+                      color: transparent;
+                      background-color: #ECDAB9;
+                    }
+                  }
+                  .chess-move-85 .from {
+                    animation-name: chess-move-85-from;
+                    animation-delay: 54s;
+                  }
+
+                  @keyframes chess-move-85-to {
+                    1% {
+                      opacity: 1;
+                    }
+                    99% {
+                      background-color: transparent;
+                    }
+                    100% {
+                      opacity: 1;
+                      background-color: #C5A076;
+                      left: 120px;
+                      top: 160px;
+                    }
+                  }
+                  .chess-move-85 .to {
+                    animation-name: chess-move-85-to;
+                    animation-delay: 54s;
+                  }</style>
+                    </div>
+                    <div class="chess-move chess-move-86">
+                        <div class="from" style="left: 160px; top: 120px;">♕</div>
+                        <div class="to" style="left: 160px; top: 120px;">♕</div>
+                        <style>@keyframes chess-move-86-from {
+                    100% {
+                      opacity: 1;
+                      color: transparent;
+                      background-color: #C5A076;
+                    }
+                  }
+                  .chess-move-86 .from {
+                    animation-name: chess-move-86-from;
+                    animation-delay: 54.6s;
+                  }
+
+                  @keyframes chess-move-86-to {
+                    1% {
+                      opacity: 1;
+                    }
+                    99% {
+                      background-color: transparent;
+                    }
+                    100% {
+                      opacity: 1;
+                      background-color: #C5A076;
+                      left: 200px;
+                      top: 80px;
+                    }
+                  }
+                  .chess-move-86 .to {
+                    animation-name: chess-move-86-to;
+                    animation-delay: 54.6s;
+                  }</style>
+                    </div>
+                    <div class="chess-move chess-move-87">
+                        <div class="from" style="left: 80px; top: 200px;">♚</div>
+                        <div class="to" style="left: 80px; top: 200px;">♚</div>
+                        <style>@keyframes chess-move-87-from {
+                    100% {
+                      opacity: 1;
+                      color: transparent;
+                      background-color: #C5A076;
+                    }
+                  }
+                  .chess-move-87 .from {
+                    animation-name: chess-move-87-from;
+                    animation-delay: 55.199999999999996s;
+                  }
+
+                  @keyframes chess-move-87-to {
+                    1% {
+                      opacity: 1;
+                    }
+                    99% {
+                      background-color: transparent;
+                    }
+                    100% {
+                      opacity: 1;
+                      background-color: #ECDAB9;
+                      left: 120px;
+                      top: 200px;
+                    }
+                  }
+                  .chess-move-87 .to {
+                    animation-name: chess-move-87-to;
+                    animation-delay: 55.199999999999996s;
+                  }</style>
+                    </div>
+                    <div class="chess-move chess-move-88">
+                        <div class="from" style="left: 200px; top: 80px;">♕</div>
+                        <div class="to" style="left: 200px; top: 80px;">♕</div>
+                        <style>@keyframes chess-move-88-from {
+                    100% {
+                      opacity: 1;
+                      color: transparent;
+                      background-color: #C5A076;
+                    }
+                  }
+                  .chess-move-88 .from {
+                    animation-name: chess-move-88-from;
+                    animation-delay: 55.8s;
+                  }
+
+                  @keyframes chess-move-88-to {
+                    1% {
+                      opacity: 1;
+                    }
+                    99% {
+                      background-color: transparent;
+                    }
+                    100% {
+                      opacity: 1;
+                      background-color: #C5A076;
+                      left: 280px;
+                      top: 80px;
+                    }
+                  }
+                  .chess-move-88 .to {
+                    animation-name: chess-move-88-to;
+                    animation-delay: 55.8s;
+                  }</style>
+                    </div>
+                    <div class="chess-move chess-move-89">
+                        <div class="from" style="left: 120px; top: 160px;">♟︎</div>
+                        <div class="to" style="left: 120px; top: 160px;">♟︎</div>
+                        <style>@keyframes chess-move-89-from {
+                    100% {
+                      opacity: 1;
+                      color: transparent;
+                      background-color: #C5A076;
+                    }
+                  }
+                  .chess-move-89 .from {
+                    animation-name: chess-move-89-from;
+                    animation-delay: 56.4s;
+                  }
+
+                  @keyframes chess-move-89-to {
+                    1% {
+                      opacity: 1;
+                    }
+                    99% {
+                      background-color: transparent;
+                    }
+                    100% {
+                      opacity: 1;
+                      background-color: #C5A076;
+                      left: 160px;
+                      top: 200px;
+                    }
+                  }
+                  .chess-move-89 .to {
+                    animation-name: chess-move-89-to;
+                    animation-delay: 56.4s;
+                  }</style>
+                    </div>
+                    <div class="chess-move chess-move-90">
+                        <div class="from" style="left: 280px; top: 80px;">♕</div>
+                        <div class="to" style="left: 280px; top: 80px;">♕</div>
+                        <style>@keyframes chess-move-90-from {
+                    100% {
+                      opacity: 1;
+                      color: transparent;
+                      background-color: #C5A076;
+                    }
+                  }
+                  .chess-move-90 .from {
+                    animation-name: chess-move-90-from;
+                    animation-delay: 57s;
+                  }
+
+                  @keyframes chess-move-90-to {
+                    1% {
+                      opacity: 1;
+                    }
+                    99% {
+                      background-color: transparent;
+                    }
+                    100% {
+                      opacity: 1;
+                      background-color: #C5A076;
+                      left: 160px;
+                      top: 200px;
+                    }
+                  }
+                  .chess-move-90 .to {
+                    animation-name: chess-move-90-to;
+                    animation-delay: 57s;
+                  }</style>
+                    </div>
+                    <div class="chess-move chess-move-91">
+                        <div class="from" style="left: 120px; top: 200px;">♚</div>
+                        <div class="to" style="left: 120px; top: 200px;">♚</div>
+                        <style>@keyframes chess-move-91-from {
+                    100% {
+                      opacity: 1;
+                      color: transparent;
+                      background-color: #ECDAB9;
+                    }
+                  }
+                  .chess-move-91 .from {
+                    animation-name: chess-move-91-from;
+                    animation-delay: 57.6s;
+                  }
+
+                  @keyframes chess-move-91-to {
+                    1% {
+                      opacity: 1;
+                    }
+                    99% {
+                      background-color: transparent;
+                    }
+                    100% {
+                      opacity: 1;
+                      background-color: #ECDAB9;
+                      left: 80px;
+                      top: 160px;
+                    }
+                  }
+                  .chess-move-91 .to {
+                    animation-name: chess-move-91-to;
+                    animation-delay: 57.6s;
+                  }</style>
+                    </div>
+                    <div class="chess-move chess-move-92">
+                        <div class="from" style="left: 160px; top: 200px;">♕</div>
+                        <div class="to" style="left: 160px; top: 200px;">♕</div>
+                        <style>@keyframes chess-move-92-from {
+                    100% {
+                      opacity: 1;
+                      color: transparent;
+                      background-color: #C5A076;
+                    }
+                  }
+                  .chess-move-92 .from {
+                    animation-name: chess-move-92-from;
+                    animation-delay: 58.199999999999996s;
+                  }
+
+                  @keyframes chess-move-92-to {
+                    1% {
+                      opacity: 1;
+                    }
+                    99% {
+                      background-color: transparent;
+                    }
+                    100% {
+                      opacity: 1;
+                      background-color: #ECDAB9;
+                      left: 200px;
+                      top: 200px;
+                    }
+                  }
+                  .chess-move-92 .to {
+                    animation-name: chess-move-92-to;
+                    animation-delay: 58.199999999999996s;
+                  }</style>
+                    </div>
+                    <div class="chess-move chess-move-93">
+                        <div class="from" style="left: 200px; top: 40px;">♟︎</div>
+                        <div class="to" style="left: 200px; top: 40px;">♟︎</div>
+                        <style>@keyframes chess-move-93-from {
+                    100% {
+                      opacity: 1;
+                      color: transparent;
+                      background-color: #ECDAB9;
+                    }
+                  }
+                  .chess-move-93 .from {
+                    animation-name: chess-move-93-from;
+                    animation-delay: 58.8s;
+                  }
+
+                  @keyframes chess-move-93-to {
+                    1% {
+                      opacity: 1;
+                    }
+                    99% {
+                      background-color: transparent;
+                    }
+                    100% {
+                      opacity: 1;
+                      background-color: #ECDAB9;
+                      left: 200px;
+                      top: 120px;
+                    }
+                  }
+                  .chess-move-93 .to {
+                    animation-name: chess-move-93-to;
+                    animation-delay: 58.8s;
+                  }</style>
+                    </div>
+                    <div class="chess-move chess-move-94">
+                        <div class="from" style="left: 200px; top: 200px;">♕</div>
+                        <div class="to" style="left: 200px; top: 200px;">♕</div>
+                        <style>@keyframes chess-move-94-from {
+                    100% {
+                      opacity: 1;
+                      color: transparent;
+                      background-color: #ECDAB9;
+                    }
+                  }
+                  .chess-move-94 .from {
+                    animation-name: chess-move-94-from;
+                    animation-delay: 59.4s;
+                  }
+
+                  @keyframes chess-move-94-to {
+                    1% {
+                      opacity: 1;
+                    }
+                    99% {
+                      background-color: transparent;
+                    }
+                    100% {
+                      opacity: 1;
+                      background-color: #ECDAB9;
+                      left: 200px;
+                      top: 120px;
+                    }
+                  }
+                  .chess-move-94 .to {
+                    animation-name: chess-move-94-to;
+                    animation-delay: 59.4s;
+                  }</style>
+                    </div>
+                    <div class="chess-move chess-move-95">
+                        <div class="from" style="left: 80px; top: 160px;">♚</div>
+                        <div class="to" style="left: 80px; top: 160px;">♚</div>
+                        <style>@keyframes chess-move-95-from {
+                    100% {
+                      opacity: 1;
+                      color: transparent;
+                      background-color: #ECDAB9;
+                    }
+                  }
+                  .chess-move-95 .from {
+                    animation-name: chess-move-95-from;
+                    animation-delay: 60s;
+                  }
+
+                  @keyframes chess-move-95-to {
+                    1% {
+                      opacity: 1;
+                    }
+                    99% {
+                      background-color: transparent;
+                    }
+                    100% {
+                      opacity: 1;
+                      background-color: #C5A076;
+                      left: 120px;
+                      top: 160px;
+                    }
+                  }
+                  .chess-move-95 .to {
+                    animation-name: chess-move-95-to;
+                    animation-delay: 60s;
+                  }</style>
+                    </div>
+                    <div class="chess-move chess-move-96">
+                        <div class="from" style="left: 280px; top: 160px;">♙</div>
+                        <div class="to" style="left: 280px; top: 160px;">♙</div>
+                        <style>@keyframes chess-move-96-from {
+                    100% {
+                      opacity: 1;
+                      color: transparent;
+                      background-color: #C5A076;
+                    }
+                  }
+                  .chess-move-96 .from {
+                    animation-name: chess-move-96-from;
+                    animation-delay: 60.599999999999994s;
+                  }
+
+                  @keyframes chess-move-96-to {
+                    1% {
+                      opacity: 1;
+                    }
+                    99% {
+                      background-color: transparent;
+                    }
+                    100% {
+                      opacity: 1;
+                      background-color: #ECDAB9;
+                      left: 280px;
+                      top: 120px;
+                    }
+                  }
+                  .chess-move-96 .to {
+                    animation-name: chess-move-96-to;
+                    animation-delay: 60.599999999999994s;
                   }</style>
                     </div>
                     <style>.chess-board {
@@ -4214,7 +4969,7 @@
               animation-fill-mode: forwards;
               animation-name: chess-clock;
               animation-delay: 3s;
-              animation-duration: 45s;
+              animation-duration: 58.199999999999996s;
               animation-timing-function: linear;
             }
             @keyframes chess-clock {
@@ -4271,7 +5026,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 6 Dec 2026, 15:51:25 (timezone Asia/Tokyo) with gh-metrics/metrics@3.35.0-beta</span>
+                <span>Last updated 7 Dec 2026, 16:23:14 (timezone Asia/Tokyo) with gh-metrics/metrics@3.35.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
